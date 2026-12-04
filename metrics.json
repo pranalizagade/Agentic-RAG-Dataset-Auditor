@@ -1,0 +1,23 @@
+[
+    {
+        "epoch": 1,
+        "train_loss": 0.3054,
+        "validation_loss": 0.3728,
+        "validation_accuracy": 1.0,
+        "learning_rate": 0.001
+    },
+    {
+        "epoch": 2,
+        "train_loss": 0.0893,
+        "validation_loss": 0.0969,
+        "validation_accuracy": 1.0,
+        "learning_rate": 0.001
+    },
+    {
+        "epoch": 3,
+        "train_loss": 0.0437,
+        "validation_loss": 0.0313,
+        "validation_accuracy": 1.0,
+        "learning_rate": 0.001
+    }
+]

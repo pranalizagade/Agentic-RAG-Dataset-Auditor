@@ -1,0 +1,501 @@
+{
+  "info": {
+    "description": "Synthetic circuit-board demo dataset",
+    "version": "1.0"
+  },
+  "licenses": [],
+  "images": [
+    {
+      "id": 1,
+      "file_name": "board_000.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 2,
+      "file_name": "board_001.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 3,
+      "file_name": "board_002.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 4,
+      "file_name": "board_003.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 5,
+      "file_name": "board_004.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 6,
+      "file_name": "board_005.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 7,
+      "file_name": "board_006.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 8,
+      "file_name": "board_007.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 9,
+      "file_name": "board_008.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 10,
+      "file_name": "board_009.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 11,
+      "file_name": "board_010.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 12,
+      "file_name": "board_011.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 13,
+      "file_name": "board_012.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 14,
+      "file_name": "board_013.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 15,
+      "file_name": "board_014.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 16,
+      "file_name": "board_015.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 17,
+      "file_name": "board_016.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 18,
+      "file_name": "board_017.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 19,
+      "file_name": "board_018.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 20,
+      "file_name": "board_019.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 21,
+      "file_name": "board_020.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 22,
+      "file_name": "board_021.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 23,
+      "file_name": "board_022.jpg",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": 24,
+      "file_name": "board_023.jpg",
+      "width": 256,
+      "height": 256
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_id": 1,
+      "bbox": [
+        85,
+        80,
+        85,
+        95
+      ],
+      "area": 8075,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 2,
+      "image_id": 2,
+      "category_id": 2,
+      "bbox": [
+        70,
+        90,
+        115,
+        75
+      ],
+      "area": 8625,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 3,
+      "image_id": 3,
+      "category_id": 1,
+      "bbox": [
+        85,
+        80,
+        85,
+        95
+      ],
+      "area": 8075,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 4,
+      "image_id": 4,
+      "category_id": 2,
+      "bbox": [
+        70,
+        90,
+        115,
+        75
+      ],
+      "area": 8625,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 5,
+      "image_id": 5,
+      "category_id": 1,
+      "bbox": [
+        85,
+        80,
+        85,
+        95
+      ],
+      "area": 8075,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 6,
+      "image_id": 6,
+      "category_id": 2,
+      "bbox": [
+        70,
+        90,
+        115,
+        75
+      ],
+      "area": 8625,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 7,
+      "image_id": 7,
+      "category_id": 1,
+      "bbox": [
+        85,
+        80,
+        85,
+        95
+      ],
+      "area": 8075,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 8,
+      "image_id": 8,
+      "category_id": 2,
+      "bbox": [
+        70,
+        90,
+        115,
+        75
+      ],
+      "area": 8625,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 9,
+      "image_id": 9,
+      "category_id": 1,
+      "bbox": [
+        85,
+        80,
+        85,
+        95
+      ],
+      "area": 8075,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 10,
+      "image_id": 10,
+      "category_id": 2,
+      "bbox": [
+        70,
+        90,
+        115,
+        75
+      ],
+      "area": 8625,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 11,
+      "image_id": 11,
+      "category_id": 1,
+      "bbox": [
+        85,
+        80,
+        85,
+        95
+      ],
+      "area": 8075,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 12,
+      "image_id": 12,
+      "category_id": 2,
+      "bbox": [
+        70,
+        90,
+        115,
+        75
+      ],
+      "area": 8625,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 13,
+      "image_id": 13,
+      "category_id": 1,
+      "bbox": [
+        85,
+        80,
+        85,
+        95
+      ],
+      "area": 8075,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 14,
+      "image_id": 14,
+      "category_id": 2,
+      "bbox": [
+        70,
+        90,
+        115,
+        75
+      ],
+      "area": 8625,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 15,
+      "image_id": 15,
+      "category_id": 1,
+      "bbox": [
+        85,
+        80,
+        85,
+        95
+      ],
+      "area": 8075,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 16,
+      "image_id": 16,
+      "category_id": 2,
+      "bbox": [
+        70,
+        90,
+        115,
+        75
+      ],
+      "area": 8625,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 17,
+      "image_id": 17,
+      "category_id": 1,
+      "bbox": [
+        85,
+        80,
+        85,
+        95
+      ],
+      "area": 8075,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 18,
+      "image_id": 18,
+      "category_id": 2,
+      "bbox": [
+        70,
+        90,
+        115,
+        75
+      ],
+      "area": 8625,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 19,
+      "image_id": 19,
+      "category_id": 1,
+      "bbox": [
+        85,
+        80,
+        85,
+        95
+      ],
+      "area": 8075,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 20,
+      "image_id": 20,
+      "category_id": 2,
+      "bbox": [
+        70,
+        90,
+        115,
+        75
+      ],
+      "area": 8625,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 21,
+      "image_id": 21,
+      "category_id": 1,
+      "bbox": [
+        85,
+        80,
+        85,
+        95
+      ],
+      "area": 8075,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 22,
+      "image_id": 22,
+      "category_id": 2,
+      "bbox": [
+        70,
+        90,
+        115,
+        75
+      ],
+      "area": 8625,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 23,
+      "image_id": 23,
+      "category_id": 1,
+      "bbox": [
+        85,
+        80,
+        85,
+        95
+      ],
+      "area": 8075,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 24,
+      "image_id": 24,
+      "category_id": 2,
+      "bbox": [
+        70,
+        90,
+        115,
+        75
+      ],
+      "area": 8625,
+      "iscrowd": 0,
+      "segmentation": []
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "capacitor"
+    },
+    {
+      "id": 2,
+      "name": "microchip"
+    }
+  ]
+}
