@@ -66,7 +66,11 @@ def main(epochs=8):
     set_seed(42)
 
     # Dataset
-    ds = COCEDataset(augment=True)
+    ds = COCEDataset(
+    annotation_file="data/grounding_dino/annotations_grounding_dino.json",
+    image_dir="data/scraped_images_150",
+    augment=True
+)
 
     n_val = max(1, int(0.2 * len(ds)))
     n_train = len(ds) - n_val

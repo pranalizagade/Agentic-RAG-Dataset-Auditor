@@ -16,7 +16,7 @@ from transformers import (
 
 MODEL_ID = "IDEA-Research/grounding-dino-tiny"
 
-IMAGE_DIR = Path("data/scraped_images")
+IMAGE_DIR = Path("data/scraped_images_150")
 OUTPUT_DIR = Path("data/grounding_dino")
 VIS_DIR = OUTPUT_DIR / "visualizations"
 

@@ -1,0 +1,410 @@
+{
+    "info": {
+        "description": "Grounding DINO zero-shot annotations",
+        "version": "1.0"
+    },
+    "licenses": [],
+    "images": [
+        {
+            "id": 1,
+            "file_name": "(r)eliures.JPG",
+            "width": 1065,
+            "height": 833
+        },
+        {
+            "id": 2,
+            "file_name": "03 phasma-umbilical-board-built-in-hackerspace.jpg",
+            "width": 2576,
+            "height": 1934
+        },
+        {
+            "id": 3,
+            "file_name": "_LES ROUTES DE L'INFO..._ - _THE ROADS OF THE INFORMATION..._ (3909736372).jpg",
+            "width": 1156,
+            "height": 916
+        },
+        {
+            "id": 4,
+            "file_name": "Chip computer part.jpg",
+            "width": 2240,
+            "height": 1368
+        },
+        {
+            "id": 5,
+            "file_name": "Circuitboard.JPG",
+            "width": 1024,
+            "height": 768
+        },
+        {
+            "id": 6,
+            "file_name": "KTH logo on a printed circuit board.jpg",
+            "width": 1268,
+            "height": 1268
+        },
+        {
+            "id": 7,
+            "file_name": "Labyrinthine circuit board lines - Flickr - quapan.jpg",
+            "width": 1273,
+            "height": 927
+        },
+        {
+            "id": 8,
+            "file_name": "PCB copper pour thermal pads.png",
+            "width": 960,
+            "height": 663
+        },
+        {
+            "id": 9,
+            "file_name": "QuickCharge trigger circuit board.jpg",
+            "width": 1818,
+            "height": 1083
+        },
+        {
+            "id": 10,
+            "file_name": "TroniTAG 2.13 ESL BWR C21ZB electronic shelf label.jpg",
+            "width": 1444,
+            "height": 726
+        },
+        {
+            "id": 11,
+            "file_name": "TSOP LandPatterns Pop+Unpop.JPG",
+            "width": 1600,
+            "height": 1200
+        },
+        {
+            "id": 12,
+            "file_name": "USB 3.0 Flash Drive PCB.jpg",
+            "width": 1920,
+            "height": 1080
+        }
+    ],
+    "annotations": [
+        {
+            "id": 1,
+            "image_id": 1,
+            "category_id": 1,
+            "bbox": [
+                31.25,
+                50.37,
+                410.26,
+                580.13
+            ],
+            "area": 238006.7,
+            "iscrowd": 0,
+            "segmentation": [],
+            "score": 0.3918
+        },
+        {
+            "id": 2,
+            "image_id": 1,
+            "category_id": 2,
+            "bbox": [
+                486.61,
+                224.82,
+                570.65,
+                466.14
+            ],
+            "area": 266000.83,
+            "iscrowd": 0,
+            "segmentation": [],
+            "score": 0.486
+        },
+        {
+            "id": 3,
+            "image_id": 2,
+            "category_id": 1,
+            "bbox": [
+                854.01,
+                651.11,
+                1459.32,
+                1274.08
+            ],
+            "area": 1859296.84,
+            "iscrowd": 0,
+            "segmentation": [],
+            "score": 0.3382
+        },
+        {
+            "id": 4,
+            "image_id": 3,
+            "category_id": 1,
+            "bbox": [
+                24.23,
+                20.2,
+                1107.46,
+                875.81
+            ],
+            "area": 969932.42,
+            "iscrowd": 0,
+            "segmentation": [],
+            "score": 0.6993
+        },
+        {
+            "id": 5,
+            "image_id": 4,
+            "category_id": 1,
+            "bbox": [
+                113.53,
+                123.59,
+                2052.48,
+                1152.75
+            ],
+            "area": 2365984.38,
+            "iscrowd": 0,
+            "segmentation": [],
+            "score": 0.7478
+        },
+        {
+            "id": 6,
+            "image_id": 5,
+            "category_id": 1,
+            "bbox": [
+                185.16,
+                98.99,
+                738.74,
+                570.56
+            ],
+            "area": 421497.08,
+            "iscrowd": 0,
+            "segmentation": [],
+            "score": 0.6563
+        },
+        {
+            "id": 7,
+            "image_id": 5,
+            "category_id": 1,
+            "bbox": [
+                395.37,
+                189.98,
+                255.34,
+                243.47
+            ],
+            "area": 62166.71,
+            "iscrowd": 0,
+            "segmentation": [],
+            "score": 0.3065
+        },
+        {
+            "id": 8,
+            "image_id": 6,
+            "category_id": 1,
+            "bbox": [
+                1.9,
+                1.42,
+                1262.92,
+                1263.41
+            ],
+            "area": 1595588.39,
+            "iscrowd": 0,
+            "segmentation": [],
+            "score": 0.5762
+        },
+        {
+            "id": 9,
+            "image_id": 6,
+            "category_id": 1,
+            "bbox": [
+                458.28,
+                310.47,
+                464.84,
+                488.77
+            ],
+            "area": 227198.91,
+            "iscrowd": 0,
+            "segmentation": [],
+            "score": 0.3311
+        },
+        {
+            "id": 10,
+            "image_id": 6,
+            "category_id": 1,
+            "bbox": [
+                904.86,
+                159.36,
+                307.72,
+                432.13
+            ],
+            "area": 132973.26,
+            "iscrowd": 0,
+            "segmentation": [],
+            "score": 0.3056
+        },
+        {
+            "id": 11,
+            "image_id": 7,
+            "category_id": 1,
+            "bbox": [
+                2.26,
+                1.25,
+                1266.23,
+                923.13
+            ],
+            "area": 1168893.04,
+            "iscrowd": 0,
+            "segmentation": [],
+            "score": 0.7774
+        },
+        {
+            "id": 12,
+            "image_id": 8,
+            "category_id": 1,
+            "bbox": [
+                17.55,
+                27.27,
+                912.99,
+                602.73
+            ],
+            "area": 550283.66,
+            "iscrowd": 0,
+            "segmentation": [],
+            "score": 0.7317
+        },
+        {
+            "id": 13,
+            "image_id": 9,
+            "category_id": 1,
+            "bbox": [
+                449.77,
+                34.05,
+                1086.29,
+                428.78
+            ],
+            "area": 465782.84,
+            "iscrowd": 0,
+            "segmentation": [],
+            "score": 0.5085
+        },
+        {
+            "id": 14,
+            "image_id": 9,
+            "category_id": 1,
+            "bbox": [
+                41.28,
+                666.66,
+                1690.39,
+                378.63
+            ],
+            "area": 640025.43,
+            "iscrowd": 0,
+            "segmentation": [],
+            "score": 0.5186
+        },
+        {
+            "id": 15,
+            "image_id": 9,
+            "category_id": 1,
+            "bbox": [
+                32.68,
+                96.62,
+                427.36,
+                316.63
+            ],
+            "area": 135316.61,
+            "iscrowd": 0,
+            "segmentation": [],
+            "score": 0.3414
+        },
+        {
+            "id": 16,
+            "image_id": 10,
+            "category_id": 1,
+            "bbox": [
+                19.74,
+                17.99,
+                1407.29,
+                688.45
+            ],
+            "area": 968849.87,
+            "iscrowd": 0,
+            "segmentation": [],
+            "score": 0.7062
+        },
+        {
+            "id": 17,
+            "image_id": 11,
+            "category_id": 1,
+            "bbox": [
+                3.2,
+                2.55,
+                1592.14,
+                1193.5
+            ],
+            "area": 1900211.55,
+            "iscrowd": 0,
+            "segmentation": [],
+            "score": 0.7206
+        },
+        {
+            "id": 18,
+            "image_id": 12,
+            "category_id": 1,
+            "bbox": [
+                520.45,
+                627.28,
+                379.09,
+                339.4
+            ],
+            "area": 128665.96,
+            "iscrowd": 0,
+            "segmentation": [],
+            "score": 0.4039
+        },
+        {
+            "id": 19,
+            "image_id": 12,
+            "category_id": 1,
+            "bbox": [
+                517.31,
+                75.92,
+                895.03,
+                385.19
+            ],
+            "area": 344754.09,
+            "iscrowd": 0,
+            "segmentation": [],
+            "score": 0.4282
+        },
+        {
+            "id": 20,
+            "image_id": 12,
+            "category_id": 1,
+            "bbox": [
+                70.32,
+                76.88,
+                1343.86,
+                383.79
+            ],
+            "area": 515754.7,
+            "iscrowd": 0,
+            "segmentation": [],
+            "score": 0.3373
+        },
+        {
+            "id": 21,
+            "image_id": 12,
+            "category_id": 1,
+            "bbox": [
+                71.37,
+                625.68,
+                1335.05,
+                341.24
+            ],
+            "area": 455570.72,
+            "iscrowd": 0,
+            "segmentation": [],
+            "score": 0.3121
+        }
+    ],
+    "categories": [
+        {
+            "id": 1,
+            "name": "circuit board",
+            "supercategory": "object"
+        },
+        {
+            "id": 2,
+            "name": "printed circuit board",
+            "supercategory": "object"
+        }
+    ]
+}

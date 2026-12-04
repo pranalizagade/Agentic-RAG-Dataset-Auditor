@@ -23,7 +23,7 @@ collection = db.get_or_create_collection(
 
 
 def load_coco():
-    return json.loads(Path("data/annotations.json").read_text())
+    return json.loads(Path("data/grounding_dino/annotations_grounding_dino.json").read_text())
 
 
 def dataset_statistics(coco):
