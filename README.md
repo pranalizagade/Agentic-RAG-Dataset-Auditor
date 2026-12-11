@@ -1,4 +1,4 @@
-# Augle AI Internship Assignment
+
 ## Automated Curation, Vision Training & LLM Data Auditing
 
 An end-to-end AI/ML pipeline that automates industrial image collection, zero-shot object annotation, custom CNN training, experiment tracking, and LLM-powered dataset auditing using Retrieval-Augmented Generation (RAG).
